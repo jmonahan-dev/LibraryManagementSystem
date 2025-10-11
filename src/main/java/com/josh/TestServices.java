@@ -20,7 +20,7 @@ public class TestServices {
         bookService.addBook(book1);
         bookService.addBook(book2);
         bookService.addBook(book3);
-        System.out.println("✅ Books added successfully!\n");
+        System.out.println("Books added successfully!\n");
         
         // Test 2: Display all books
         System.out.println("2. All books in library:");
@@ -37,7 +37,7 @@ public class TestServices {
         
         memberService.addMember(member1);
         memberService.addMember(member2);
-        System.out.println("✅ Members added successfully!\n");
+        System.out.println("Members added successfully!\n");
         
         // Test 4: Display all members
         System.out.println("4. All library members:");
@@ -55,7 +55,7 @@ public class TestServices {
             
             boolean borrowed = loanService.borrowBook(bookId, memberId, 14);
             if (borrowed) {
-                System.out.println("✅ Book borrowed successfully!");
+                System.out.println("Book borrowed successfully!");
             }
         }
         System.out.println();
