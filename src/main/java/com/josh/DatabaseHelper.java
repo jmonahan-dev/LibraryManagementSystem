@@ -45,10 +45,10 @@ public class DatabaseHelper {
      */
     public static boolean testConnection() {
         try (Connection conn = getConnection()) {
-            System.out.println("✅ Database connection successful!");
+            System.out.println(" Database connection successful!");
             return true;
         } catch (SQLException e) {
-            System.err.println("❌ Database connection failed: " + e.getMessage());
+            System.err.println(" Database connection failed: " + e.getMessage());
             return false;
         }
     }
